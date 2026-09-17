@@ -30,7 +30,7 @@ TBD
 After downloading the file, install it on an Android device and allow installation from unknown sources if the device requests permission.
 
 # Repository
-TBD
+https://github.com/app-ISIS3510/Flutter
 
 # Mockups
 TBD
