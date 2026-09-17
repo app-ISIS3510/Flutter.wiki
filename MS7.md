@@ -29,8 +29,8 @@ TBD
 
 After downloading the file, install it on an Android device and allow installation from unknown sources if the device requests permission.
 
-## Repository
+# Repository
 TBD
 
-## Mockups
+# Mockups
 TBD
