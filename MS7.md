@@ -35,7 +35,7 @@ https://github.com/app-ISIS3510/Flutter
 # Views
 | View | Screenshot |
 |---|---|
-| Home / Map (with no active parking) | <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/48cc010e-815c-4d66-82e3-7299d487db04" /> |
+| Home / Map (with no active parking) | <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/48cc010e-815c-4d66-82e3-7299d487db04" /> |
 | Home / Map (with active parking) | <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/7869f481-b56b-49a3-a019-e2e2931ab80b" /> |
 | Parking Lots | <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/3dbd684b-9b17-4281-a8c3-877c570a8f7b" /> |
 | Parking Details | ![Parking Details](PUT_IMAGE_LINK_HERE) |
