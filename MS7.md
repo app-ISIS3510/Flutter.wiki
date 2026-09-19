@@ -26,7 +26,8 @@ flutter run -d chrome
 An Android APK is also provided for testing the prototype directly on a mobile device.
 
 APK:
-[Dowload Link](https://uniandes-my.sharepoint.com/:u:/g/personal/c_fajardos_uniandes_edu_co/IQDCHLx2FWIcRJrgg2TVkCIoAYQR6uQbfuWjPxQuAhwbInU?e=J5if7F)
+
+[Dowload Link](https://uniandes-my.sharepoint.com/:u:/g/personal/c_fajardos_uniandes_edu_co/IQDCHLx2FWIcRJrgg2TVkCIoAVFhxOuL9c9YKIT7g5AwMxg?e=FaLSPX)
 
 After downloading the file, install it on an Android device and allow installation from unknown sources if the device requests permission.
 
