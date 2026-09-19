@@ -26,7 +26,7 @@ flutter run -d chrome
 An Android APK is also provided for testing the prototype directly on a mobile device.
 
 APK:
-TBD
+[Dowload Link](https://uniandes-my.sharepoint.com/:u:/g/personal/c_fajardos_uniandes_edu_co/IQDCHLx2FWIcRJrgg2TVkCIoAYQR6uQbfuWjPxQuAhwbInU?e=J5if7F)
 
 After downloading the file, install it on an Android device and allow installation from unknown sources if the device requests permission.
 
@@ -39,7 +39,7 @@ https://github.com/app-ISIS3510/Flutter
 | Home / Map (with no active parking) | <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/48cc010e-815c-4d66-82e3-7299d487db04" /> |
 | Home / Map (with active parking) | <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/7869f481-b56b-49a3-a019-e2e2931ab80b" /> |
 | Parking Lots | <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/3dbd684b-9b17-4281-a8c3-877c570a8f7b" /> |
-| Parking Details | <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/069841e6-cf2a-4d90-a50b-a53ca049fc69" /> |
+| Parking Details | <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/069841e6-cf2a-4d90-a50b-a53ca049fc69" /> |
 | Pickup Time | <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/3439e76a-1b2c-4c6b-8552-c1b7d70098ca" /> |
 | Change Pickup Time | <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/14c04e8c-8920-4fae-8a63-9a47cd8e4c9d" /> |
 | Search | <img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/f3219721-4239-45a8-82b3-fad2d6ea1f42" /> |
