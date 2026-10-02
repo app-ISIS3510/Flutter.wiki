@@ -27,7 +27,7 @@ An Android APK is also provided for testing the prototype directly on a mobile d
 
 APK:
 
-[Dowload Link]()
+[Dowload Link](https://uniandes-my.sharepoint.com/:u:/g/personal/c_fajardos_uniandes_edu_co/IQCJjgsGqtxrQrcqlLhx8VP3ASFyFs3mrCLQYtT9F8pX33s?e=H864O3)
 
 After downloading the file, install it on an Android device and allow installation from unknown sources if the device requests permission.
 
