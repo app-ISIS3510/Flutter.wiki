@@ -1,5 +1,5 @@
-# Run App
-The ParkU prototype can be executed in different ways depending on the available environment.
+
+The ParkU app can be executed in different ways depending on the available environment.
 
 ## Option 1 – Run from source
 
